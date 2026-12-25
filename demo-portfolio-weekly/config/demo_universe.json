@@ -1,0 +1,73 @@
+{
+  "project": "demo-portfolio-weekly",
+  "title": "通用资产组合周报生成器",
+  "disclaimer": "模拟数据，仅供技术演示，不构成任何投资建议",
+  "trading_calendar": {
+    "start": "2025-01-02",
+    "end": "2026-12-25",
+    "holidays": [
+      "2025-01-01",
+      "2025-01-28", "2025-01-29", "2025-01-30", "2025-01-31",
+      "2025-04-04",
+      "2025-05-01", "2025-05-02", "2025-05-05",
+      "2025-10-01", "2025-10-02", "2025-10-03", "2025-10-06", "2025-10-07",
+      "2026-01-01",
+      "2026-02-16", "2026-02-17", "2026-02-18", "2026-02-19", "2026-02-20",
+      "2026-04-06",
+      "2026-05-01",
+      "2026-06-19",
+      "2026-09-25",
+      "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"
+    ]
+  },
+  "benchmark": {
+    "code": "DEMO-BENCH-1",
+    "name": "示例综合基准（Demo Benchmark 1）",
+    "currency": "CNY",
+    "annual_drift": 0.045,
+    "annual_volatility": 0.115
+  },
+  "products": [
+    {
+      "code": "DEMO-FUND-A",
+      "name": "示例基金 A（Demo Fund A）",
+      "strategy": "稳健增强",
+      "currency": "CNY",
+      "beta": 0.45,
+      "annual_drift": 0.012,
+      "residual_volatility": 0.024
+    },
+    {
+      "code": "DEMO-FUND-B",
+      "name": "示例基金 B（Demo Fund B）",
+      "strategy": "均衡配置",
+      "currency": "CNY",
+      "beta": 0.85,
+      "annual_drift": 0.022,
+      "residual_volatility": 0.045
+    },
+    {
+      "code": "DEMO-FUND-C",
+      "name": "示例基金 C（Demo Fund C）",
+      "strategy": "进取成长",
+      "currency": "CNY",
+      "beta": 1.15,
+      "annual_drift": 0.036,
+      "residual_volatility": 0.088
+    }
+  ],
+  "portfolio": {
+    "code": "DEMO-PORT-1",
+    "name": "示例组合一号（Demo Portfolio 1）",
+    "weights": {
+      "DEMO-FUND-A": 0.4,
+      "DEMO-FUND-B": 0.35,
+      "DEMO-FUND-C": 0.25
+    }
+  },
+  "risk_free_rate": 0.015,
+  "generator": {
+    "seed": 20261225,
+    "start_nav": 1.0
+  }
+}

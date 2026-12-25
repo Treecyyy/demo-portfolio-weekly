@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "demo-portfolio-service": {
+      "command": "D:/path/to/demo-portfolio-weekly/.venv/Scripts/python.exe",
+      "args": [
+        "D:/path/to/demo-portfolio-weekly/mcp_server/demo_portfolio_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
